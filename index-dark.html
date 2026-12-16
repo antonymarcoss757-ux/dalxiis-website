@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dalxiis — Safar Qurux Badan</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, sans-serif; background: #050b14; color: #e6f2fb; }
+  header { background: #0a1626; color: white; padding: 16px 20px;
+           display: flex; justify-content: space-between; align-items: center; }
+  header .logo { font-size: 22px; font-weight: bold; }
+  header nav a { color: white; text-decoration: none; margin-left: 16px; }
+  .hero { background: linear-gradient(rgba(3,10,20,.72), rgba(3,10,20,.72)),
+          url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600') center/cover;
+          color: white; text-align: center; padding: 90px 20px; }
+  .hero h1 { font-size: 42px; margin-bottom: 12px; }
+  .hero p { font-size: 18px; margin-bottom: 24px; }
+  .btn { display: inline-block; background: #f59e0b; color: white; padding: 14px 30px;
+         border: none; border-radius: 30px; font-size: 16px; font-weight: bold;
+         cursor: pointer; text-decoration: none; }
+  section { max-width: 1100px; margin: 0 auto; padding: 50px 20px; }
+  h2 { text-align: center; font-size: 30px; margin-bottom: 30px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
+  .card { background: #0d1b2e; border-radius: 16px; overflow: hidden;
+          box-shadow: 0 6px 20px rgba(0,0,0,.55); border: 1px solid #1c3552; }
+  .card img { width: 100%; height: 190px; object-fit: cover; }
+  .card .body { padding: 18px; }
+  .card p { color: #9db8cf; font-size: 14px; line-height: 1.5; }
+  .price { color: #38bdf8; font-weight: bold; font-size: 20px; margin: 12px 0; }
+  .card button { width: 100%; background: #0284c7; color: white; border: none;
+                 padding: 12px; border-radius: 10px; font-weight: bold; cursor: pointer; }
+  form { background: #0d1b2e; max-width: 560px; margin: 0 auto; padding: 30px;
+         border-radius: 16px; box-shadow: 0 6px 20px rgba(0,0,0,.55); border: 1px solid #1c3552; }
+  label { display: block; margin: 16px 0 6px; font-weight: bold; font-size: 14px; }
+  input, select, textarea { width: 100%; padding: 13px; border: 1px solid #1c3552; background: #081423; color: #e6f2fb;
+                            border-radius: 10px; font-size: 15px; font-family: inherit; }
+  textarea { min-height: 110px; }
+  form .btn { width: 100%; margin-top: 22px; }
+  #result { margin-top: 16px; text-align: center; color: #16a34a; font-weight: bold; }
+  footer { background: #03080f; color: #9db8cf; text-align: center; padding: 28px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">✈️ Dalxiis</div>
+  <nav>
+    <a href="#meelaha">Meelaha</a>
+    <a href="#dalbo">Dalbo</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Safarkaaga Riyada ah Halkan Ka Bilow 🌍</h1>
+  <p>Dubai, Istanbul, Maldives iyo meelo kale oo qurux badan.</p>
+  <a class="btn" href="#dalbo">Hadda Dalbo</a>
+</div>
+
+<section id="meelaha">
+  <h2>Meelaha Ugu Caansan</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800" alt="Dubai">
+      <div class="body">
+        <h3>Dubai, UAE 🇦🇪</h3>
+        <p>Burj Khalifa, suuqyo waaweyn iyo xeeb qurux badan.</p>
+        <div class="price">$899 / qofkiiba</div>
+        <button onclick="dooro('Dubai')">Dooro Dubai</button>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=800" alt="Istanbul">
+      <div class="body">
+        <h3>Istanbul, Turkiga 🇹🇷</h3>
+        <p>Taariikh qani ah, Hagia Sophia iyo Bosphorus.</p>
+        <div class="price">$749 / qofkiiba</div>
+        <button onclick="dooro('Istanbul')">Dooro Istanbul</button>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800" alt="Maldives">
+      <div class="body">
+        <h3>Maldives 🇲🇻</h3>
+        <p>Biyo nadiif ah iyo jasiirado jannada u eg.</p>
+        <div class="price">$1,499 / qofkiiba</div>
+        <button onclick="dooro('Maldives')">Dooro Maldives</button>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800" alt="Muqdisho">
+      <div class="body">
+        <h3>Muqdisho, Soomaaliya 🇸🇴</h3>
+        <p>Xeebta Liido iyo badda Hindiya.</p>
+        <div class="price">$299 / qofkiiba</div>
+        <button onclick="dooro('Muqdisho')">Dooro Muqdisho</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="dalbo">
+  <h2>Dalabkaaga Soo Dir</h2>
+  <form id="dalabForm">
+    <label>Magacaaga</label>
+    <input id="magac" type="text" placeholder="Magacaaga oo buuxa" required>
+
+    <label>Meesha aad rabto</label>
+    <select id="meel" required>
+      <option value="">-- Dooro meel --</option>
+      <option>Dubai</option>
+      <option>Istanbul</option>
+      <option>Maldives</option>
+      <option>Muqdisho</option>
+    </select>
+
+    <label>Taariikhda safarka</label>
+    <input id="taariikh" type="date">
+
+    <label>Tirada dadka</label>
+    <input id="dad" type="number" min="1" value="1">
+
+    <label>Fariintaada</label>
+    <textarea id="fariin" placeholder="Fariintaada halkan ku qor..." required></textarea>
+
+    <button class="btn" type="submit">📩 Fariinta Dir</button>
+    <p id="result"></p>
+  </form>
+</section>
+
+<footer>© 2026 Dalxiis — Safar qurux badan ✈️</footer>
+
+<script>
+  // TALLAABO 1: antonymarcos757@gmail.com ku beddel Gmail-kaaga dhabta ah.
+  // TALLAABO 2: Marka ugu horreysa ee fariin la diro, Gmail-kaaga waxaa
+  //   ku soo dhacaya email xaqiijin (Activate) ah — hal mar taabo.
+  // TALLAABO 3 (EMAIL-KA QARI): Xaqiijinta ka dib FormSubmit wuxuu kuu
+  //   soo dirayaa random string (tusaale: a1b2c3d4...). Halkan email-kaaga
+  //   ku beddel random string-gaas:
+  //   https://formsubmit.co/ajax/RANDOM-STRING-GAAGA
+  //   Markaas email-kaagu code-ka GitHub-ka kama muuqdo, dadkuna ma arkaan.
+  const FORM_ENDPOINT = "https://formsubmit.co/ajax/antonymarcos757@gmail.com";
+
+  function dooro(meel) {
+    document.getElementById("meel").value = meel;
+    document.getElementById("dalbo").scrollIntoView({ behavior: "smooth" });
+  }
+
+  document.getElementById("dalabForm").addEventListener("submit", async function (event) {
+    event.preventDefault();
+    const result = document.getElementById("result");
+    const data = {
+      magac: document.getElementById("magac").value,
+      meel: document.getElementById("meel").value,
+      taariikh: document.getElementById("taariikh").value,
+      dad: document.getElementById("dad").value,
+      fariin: document.getElementById("fariin").value,
+      _subject: "Dalab dalxiis cusub website-ka"
+    };
+    result.textContent = "Waa la dirayaa...";
+    try {
+      const res = await fetch(FORM_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(data)
+      });
+      if (!res.ok) throw new Error("send failed");
+      result.textContent = "✅ Waad mahadsan tahay! Fariintaada waa la helay.";
+      event.target.reset();
+    } catch (e) {
+      result.style.color = "#dc2626";
+      result.textContent = "❌ Fariintu ma dirmin. Mar kale isku day.";
+    }
+  });
+</script>
+
+</body>
+</html>
